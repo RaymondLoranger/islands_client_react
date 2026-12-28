@@ -4,14 +4,22 @@ defmodule Islands.Client.React.MixProject do
   def project do
     [
       app: :islands_client_react,
-      version: "0.1.44",
-      elixir: "~> 1.11",
+      version: "0.1.45",
+      elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       name: "Islands Client React",
       source_url: source_url(),
       description: description(),
       package: package(),
-      deps: deps()
+      deps: deps(),
+      docs: docs()
+    ]
+  end
+
+  defp docs do
+    [
+      main: "readme",
+      extras: ["README.md"]
     ]
   end
 
@@ -20,9 +28,7 @@ defmodule Islands.Client.React.MixProject do
   end
 
   defp description do
-    """
-    Reacts to a game state in the Game of Islands.
-    """
+    "Reacts to a game state in the Game of Islands."
   end
 
   defp package do
@@ -45,7 +51,7 @@ defmodule Islands.Client.React.MixProject do
   defp deps do
     [
       {:dialyxir, "~> 1.0", only: :dev, runtime: false},
-      {:ex_doc, "~> 0.22", only: :dev, runtime: false},
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
       {:islands_client_game_over, "~> 0.1"},
       {:islands_client_state, "~> 0.1"},
       {:islands_client_wait, "~> 0.1"},
