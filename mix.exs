@@ -4,7 +4,7 @@ defmodule Islands.Client.React.MixProject do
   def project do
     [
       app: :islands_client_react,
-      version: "0.1.45",
+      version: "0.1.46",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       name: "Islands Client React",
